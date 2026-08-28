@@ -1,0 +1,20 @@
+Create database Shopping;
+ use shopping;
+ 
+create table shoppe(
+id int,
+item_name varchar(15) not null,
+item_price DECIMAL(10,2) NOT NULL,
+item_quantity int
+);
+  
+  insert into shoppe values (101,'Sugar',18,1),(102,'Rice',250,5),(103,'Ice cream',60,2),(104,'Maggie',12,1);
+
+ select*from shoppe;
+ 
+ Expexted Result:
+# id	item_name	item_price	item_quantity
+101	Sugar	           18.00	    1
+102	Rice	           250.00	    5
+103	Ice cream	   60.00	    2
+104	Maggie             12.00	    1
